@@ -4,6 +4,13 @@ A production-grade, **AI-powered geospatial analytics and routing system** desig
 
 ---
 
+## Dataset
+
+This project utilizes the **US Accidents Dataset** (covering 49 states). Due to file size constraints, the CSV is not included in the repository. 
+You can download the dataset here: [US Accidents (2016 - 2023) - Kaggle](https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents)
+
+---
+
 ## Capstone Framing
 
 This project represents an advanced geospatial AI pipeline, going beyond simple data visualization. It incorporates predictive machine learning, real-time environmental data, vector database retrieval, and dynamic graph routing. Each architectural decision—from ML caching to RAG-grounded LLM insights—addresses real-world challenges in urban safety and traffic management.
