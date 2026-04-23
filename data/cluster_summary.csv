@@ -1,0 +1,6 @@
+Cluster,Total_Accidents,Average_Severity,Average_Visibility,Dominant_Weather,Risk_Score
+3,28581,1.99,8.82,Fair,56.89
+1,26352,1.99,9.15,Fair,52.43
+2,25501,1.99,9.3,Fair,50.71
+0,10074,3.2,9.03,Fair,32.28
+4,9492,3.07,9.2,Clear,29.14

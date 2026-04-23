@@ -1,0 +1,16 @@
+Urban Traffic Safety and Intervention Guidelines
+
+1. High Severity Intersections (Risk > 0.75):
+- Implement automated traffic enforcement cameras.
+- Re-engineer intersection geometry to reduce crossing distances.
+- Introduce dedicated turning phases to avoid conflicts.
+
+2. Poor Visibility Mitigation (Rain, Fog, Night):
+- Upgrade street lighting to LED with dynamic brightness.
+- Install highly reflective road markings and raised pavement markers.
+- Deploy smart weather sensors that automatically lower variable speed limits during adverse conditions.
+
+3. Rush Hour Congestion Accidents:
+- Implement adaptive traffic signal control to smooth flow.
+- Introduce congestion pricing or restricted lanes for high-occupancy vehicles.
+- Improve public transit reliability to reduce single-occupancy vehicle traffic.
